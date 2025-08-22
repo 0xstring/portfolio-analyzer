@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual envs
+venv/
+.env/
+.venv/
+
+# Streamlit
+.streamlit/
+streamlit.log
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Outputs (if you ever save images/files)
+outputs/
